@@ -44,7 +44,7 @@ Este projeto apresenta um exemplo prático de manipulação de dados estruturado
      ```bash
      python seu_arquivo.py
      ```
-   - O arquivo `arquivo_joaquim.json` será gerado na pasta definida.
+   - O arquivo `arquivo_joaquim.json` ou crie um novo arquivo que  será gerado na pasta definida.
 
 ### Observações Importantes
 
@@ -57,3 +57,5 @@ Este projeto apresenta um exemplo prático de manipulação de dados estruturado
 Este README oferece uma visão clara sobre a estrutura e o funcionamento do projeto, ideal para desenvolvedores que precisam compreender ou reutilizar o código apresentado.
 
 ### Criado por : Joaquim Eliseu Menianga
+
+###Linguagens de Programação e Ferramentas: Python , MySQL, Git, Github.
